@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grid Start/End Equal Boxes</title>
+<style>
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(3, 80px);
+    grid-template-rows: repeat(3, 80px);
+    gap: 5px;
+    padding: 50px;
+    border: 3px solid #333;
+    justify-content: center;
+    background-color: #ffdead;
+    align-content: space-around;
+
+  }
+
+  .item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #333;
+    background: #87cefa;
+    font-size: 0.8rem;
+    text-align: center;
+    font-weight: bold;
+    padding: 15px;
+  }
+
+
+  .col-start-end { grid-column-start: 2; grid-column-end: 3; background: #ffa07a; }
+  .row-start-end { grid-row-start: 2; grid-row-end: 3; background: #98fb98; }
+  .start-end { grid-column-start: 3; grid-column-end: 4; grid-row-start: 1; grid-row-end: 2; background: #f0e68c; }
+
+  .justify-center { justify-self: center; background: #ffb6c1; }
+
+  .align-end { align-self: end; background: #ffdead; }
+
+</style>
+</head>
+<body>
+  <h1>ITEMS PROPERTIES USAGE</h1>
+
+<div class="grid">
+  <div class="item col-start-end">Col 2</div>       
+  <div class="item row-start-end">Row 2</div>    
+  <div class="item start-end">Start/End</div>      
+  <div class="item justify-center">Center</div>    
+  <div class="item align-end">End</div>           
+  <div class="item">Normal 1</div>
+  <div class="item">Normal 2</div>
+  <div class="item">Normal 3</div>
+  <div class="item">Normal 4</div>
+</div>
+
+</body>
+</html>
